@@ -45,16 +45,15 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Got
 </symbol>
 <symbol id="hk" viewBox="0 0 100 140">
 <path d="M38 104L37 131H48L49 104ZM51 104L52 131H63L62 104Z" fill="#4D6A8A" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/><use href="#legs"/>
-<path d="M29 38Q27 12 50 11Q73 12 71 38L71 52Q65 44 66 32H34Q35 44 29 52Z" fill="#141414"/><circle cx="67" cy="13" r="7.5" fill="#141414"/>
 <rect x="45" y="55" width="10" height="10" fill="#F7E2CC" stroke="#141414" stroke-width="2.4"/>
 <path d="M31 106Q29 74 39 66Q50 62 61 66Q71 74 69 106Z" fill="#8CAACA" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/><path d="M61 66Q71 74 69 106H60Q64 86 61 66Z" fill="url(#tone)"/>
 <path d="M38 74H62L64 106H36Z" fill="#fff" stroke="#141414" stroke-width="2" stroke-linejoin="round"/><path d="M43 88H57V96H43Z" fill="none" stroke="#141414" stroke-width="1.5"/>
 <path d="M36 72Q27 84 29 99M64 72Q73 84 71 99" fill="none" stroke="#141414" stroke-width="9.6" stroke-linecap="round"/><path d="M36 72Q27 84 29 99M64 72Q73 84 71 99" fill="none" stroke="#8CAACA" stroke-width="5" stroke-linecap="round"/>
 <circle cx="29" cy="101" r="3.8" fill="#F7E2CC" stroke="#141414" stroke-width="2"/><circle cx="71" cy="101" r="3.8" fill="#F7E2CC" stroke="#141414" stroke-width="2"/>
 <use href="#face"/>
-<path d="M33 28q5 7 10 1q4 6 9 0q5 6 10 0q3 4 5 1v-4q-17-5-34 0Z" fill="#141414"/>
-<path d="M31 27Q31 12 50 12Q69 12 69 27Q50 20 31 27Z" fill="#B9CDE0" stroke="#141414" stroke-width="2.2" stroke-linejoin="round"/><path d="M67 23l8-3-2 8Z" fill="#B9CDE0" stroke="#141414" stroke-width="1.8" stroke-linejoin="round"/>
-<use href="#eyes"/><path d="M38.2 35l-2.4-1.6M61.8 35l2.4-1.6" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/><path d="M47 50q3 2.6 6 0" fill="none" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M30.5 33Q29 11 50 10Q71 11 69.5 33Q67 25 62 23L58 27 54 21 49 26 45 20 41 26 37 23Q32 26 30.5 33Z" fill="#141414"/>
+<use href="#eyes"/><path d="M37.5 32.5l8-1.5M62.5 32.5l-8-1.5" stroke="#141414" stroke-width="2" stroke-linecap="round"/>
+<path d="M42.5 47.5q7.5-3.5 15 0q-3 3.2-7.5 1.8q-4.5 1.4-7.5-1.8Z" fill="#141414"/><path d="M47 52q3 2 6 0" fill="none" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/>
 </symbol>
 <symbol id="sec" viewBox="0 0 100 140">
 <path d="M38 104L37 131H48L49 104ZM51 104L52 131H63L62 104Z" fill="#3B4656" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/><use href="#legs"/>
@@ -272,7 +271,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Got
 .score .c{justify-content:center}
 #vg>div{height:10.2cqh}#og>div{height:8.9cqh}
 .dot{display:inline-block;font-size:max(10px,1.2cqw);font-weight:900;padding:.4cqh .9cqw;border-radius:99px;border:2px dashed var(--ink);background:#fff;transform:scale(0);transition:transform .5s var(--pop)}
-.dot.g{background:var(--ok);border:2px solid var(--ink);color:#fff}.dot.a{background:var(--mid);border:2px solid var(--ink);color:#141414}.dot.r{background:var(--no);border:2px solid var(--ink);color:#fff}
+.dot.l{background:repeating-linear-gradient(45deg,#6E4FA3 0 .45cqw,#8A6CC0 .45cqw .9cqw);border:2px solid var(--ink);color:#fff}.dot.g{background:var(--ok);border:2px solid var(--ink);color:#fff}.dot.a{background:var(--mid);border:2px solid var(--ink);color:#141414}.dot.r{background:var(--no);border:2px solid var(--ink);color:#fff}
 .on .dot{transform:none}
 .key{display:flex;gap:.6cqw;flex-wrap:wrap;margin-top:1cqh}
 .key .dot{transform:none;font-size:max(11px,1.4cqw)}
@@ -280,13 +279,15 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Got
 <div class="it txt" data-on="8">
 <p class="eb rv">Verdict</p>
 <h2 class="rv">Does MDI comply?</h2>
-<div class="key rv"><span class="dot g">Met</span><span class="dot a">Partly</span><span class="dot r">Not met</span><span class="dot">Pending</span></div>
+<div class="key rv"><span class="dot g">Met</span><span class="dot l">Met by loophole</span><span class="dot a">Partly</span><span class="dot r">Not met</span><span class="dot">Pending</span></div>
+<p class="rv" style="font-size:max(12px,1.5cqw)!important;margin-top:1.4cqh">Loophole: met on paper, by design. Wages are paid by the day, so no dues ever pile up.</p>
 </div>
 <div class="it score" id="vg" data-on="8"></div>
 <div class="it txt" data-on="9">
 <p class="eb rv">OSH walk-through</p>
 <h2 class="rv">What we saw</h2>
-<div class="key rv"><span class="dot g">Green</span><span class="dot a">Amber</span><span class="dot r">Red</span><span class="dot">Not scored</span></div>
+<div class="key rv"><span class="dot g">Green</span><span class="dot l">Loophole</span><span class="dot a">Amber</span><span class="dot r">Red</span><span class="dot">Not scored</span></div>
+<p class="rv" style="font-size:max(12px,1.5cqw)!important;margin-top:1.4cqh">Loophole: 8-to-8 twelve-hour shifts, arranged so night-work rules are side-stepped.</p>
 </div>
 <div class="it score" id="og" data-on="9"></div>
 
@@ -376,22 +377,22 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Got
 
 <script>
 {
-/* ===== Fill in after the interviews: g = met/green, a = partly/amber, r = not met/red, "" = pending. Columns: cook, housekeeping, security ===== */
+/* ===== Fill in after the interviews: g = met/green, l = met by loophole, a = partly/amber, r = not met/red, "" = pending. Columns: cook, housekeeping, security ===== */
 const VERDICT = [
   ["Appointment letter", "", "a", "a"],
   ["1 month notice", "", "a", "r"],
   ["15 days' pay per year", "", "", "r"],
   ["Re-skilling pay", "", "r", "r"],
   ["Service carried over", "", "a", ""],
-  ["Dues settled", "", "", ""]
+  ["Dues settled", "", "l", "l"]
 ];
 const OSH = [
   ["Appointment letters", "", "a", "a"],
   ["Health check-up", "", "r", ""],
   ["Safety gear", "", "g", ""],
   ["Drinking water", "", "g", "g"],
-  ["Toilets, rest area", "", "r", ""],
-  ["Women's night safety", "", "a", "g"],
+  ["Toilets, rest area", "", "r", "a"],
+  ["Women's night safety", "", "l", "l"],
   ["Contractor licence", "", "", ""]
 ];
 
@@ -441,7 +442,7 @@ for (const b of document.querySelectorAll('.bigburst')) b.innerHTML = burst(110,
 }
 
 /* scorecards */
-const WORD = {g:"Met",a:"Partly",r:"Not met"}, OWORD = {g:"Green",a:"Amber",r:"Red"};
+const WORD = {g:"Met",l:"Loophole",a:"Partly",r:"Not met"}, OWORD = {g:"Green",l:"Loophole",a:"Amber",r:"Red"};
 const fill = (el, rows, words) => {
   let n = 0;
   el.innerHTML = rows.map(r => '<div>' + r[0] + '</div>' + r.slice(1).map(s => {
