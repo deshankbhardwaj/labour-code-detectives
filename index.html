@@ -96,7 +96,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Got
 .burst{position:absolute;left:50%;top:50%;width:270%;height:auto;transform:translate(-50%,-50%) scale(.5);opacity:0;transition:opacity .6s var(--e),transform 1s var(--e);z-index:-1;pointer-events:none;overflow:visible}
 .burst g{animation:spin 80s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-#box[data-step="2"] #f0 .burst,#box[data-step="3"] #f1 .burst,#box[data-step="4"] #f2 .burst{opacity:1;transform:translate(-50%,-50%) scale(1)}
+#box[data-step="2"] #f0 .burst,#box[data-step="3"] #f1 .burst,#box[data-step="4"] #f2 .burst,#box[data-step="10"] #f3 .burst{opacity:1;transform:translate(-50%,-50%) scale(1)}
 .bar{position:absolute;left:10%;right:10%;top:calc(100% + 1.5cqh);height:1.6cqh;border-radius:9px;border:2px solid var(--ink);background:#fff;overflow:hidden;opacity:0;transition:opacity .5s}
 .bar i{position:absolute;inset:0;background:var(--ink);transform-origin:0 50%;transform:scaleX(0);transition:transform 1.1s var(--e) .4s}
 #box[data-step="5"] .bar,#box[data-step="6"] .bar{opacity:1}
@@ -163,7 +163,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Got
 <style>
 .frame{left:47cqw;top:6cqh;width:46cqw;aspect-ratio:16/9;background:#fff;border:max(3px,.3cqw) solid var(--ink);overflow:hidden}
 .slot{position:absolute;inset:0;display:grid;place-items:center;text-align:center;opacity:0;transition:opacity .7s var(--e) .2s;pointer-events:none;background-image:radial-gradient(#141414 .09cqw,transparent .1cqw);background-size:.9cqw .9cqw}
-#box[data-step="2"] .slot[data-k="2"],#box[data-step="3"] .slot[data-k="3"],#box[data-step="4"] .slot[data-k="4"]{opacity:1;pointer-events:auto}
+#box[data-step="2"] .slot[data-k="2"],#box[data-step="3"] .slot[data-k="3"],#box[data-step="4"] .slot[data-k="4"],#box[data-step="10"] .slot[data-k="10"]{opacity:1;pointer-events:auto}
 .slot>div{background:#fff;border:max(2px,.22cqw) solid var(--ink);border-radius:50%;width:16cqw;aspect-ratio:1;display:grid;place-items:center;align-content:center}
 .slot video,.slot iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
 .play{width:6.4cqw;height:6.4cqw;border-radius:50%;display:grid;place-items:center;margin:0 auto 1cqh;background:currentColor}
@@ -175,17 +175,18 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Got
 .say::after{content:"";position:absolute;right:4cqw;bottom:-2.2cqw;width:2.4cqw;height:2.4cqw;background:#fff;border-right:max(2px,.25cqw) solid var(--ink);border-bottom:max(2px,.25cqw) solid var(--ink);transform:skewX(35deg) rotate(20deg)}
 .yt{position:absolute;bottom:1cqh;right:1.2cqw;font-size:max(11px,1.2cqw);background:#fff;padding:.3cqh .8cqw;border:2px solid var(--ink);color:var(--ink)}
 </style>
-<div class="it frame" data-on="2,3,4">
-<div class="slot" data-k="2" data-mp4="" data-yt=""><div style="color:var(--gD)"><div class="play"></div><small>Clip soon</small></div></div>
+<div class="it frame" data-on="2,3,4,10">
+<div class="slot" data-k="2" data-mp4="" data-yt="gE6oRTxuwHs"><div style="color:var(--gD)"><div class="play"></div><small>Clip soon</small></div></div>
 <div class="slot" data-k="3" data-mp4="" data-yt="uBAgIoza14g"><div style="color:var(--bD)"><div class="play"></div><small>Clip soon</small></div></div>
+<div class="slot" data-k="10" data-mp4="" data-yt=""><div style="color:#555"><div class="play"></div><small>Clip soon</small></div></div>
 <div class="slot" data-k="4" data-mp4="" data-yt="ztErVvmvZ8g"><div style="color:var(--sD)"><div class="play"></div><small>Clip soon</small></div></div>
 </div>
 
 <div class="it txt" data-on="2">
 <p class="eb rv" style="background:var(--gD)!important">Crew one</p>
 <h2 class="rv">Mess kitchen</h2>
-<dl class="facts rv"><dt>At MDI</dt><dd><span class="bl">__ yrs</span></dd><dt>Contractors seen</dt><dd><span class="bl">__</span></dd><dt>Letter</dt><dd><span class="bl">yes / no</span></dd></dl>
-<p class="say rv">&ldquo;<span class="bl">in their words</span>&rdquo;</p>
+<dl class="facts rv"><dt>Role</dt><dd>Mess helper</dd><dt>Paper in hand</dt><dd>ID card only</dd><dt>Duty starts</dt><dd>8 am</dd><dt>PF</dt><dd>Yes</dd></dl>
+<p class="say rv">&ldquo;The day they remove you, they don't tell you before.&rdquo;</p>
 </div>
 <div class="it txt" data-on="3">
 <p class="eb rv" style="background:var(--bD)!important">Crew two</p>
@@ -255,7 +256,6 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Got
 <div class="it txt" data-on="7">
 <p class="eb rv">Old law vs new code</p>
 <h2 class="rv">What changed</h2>
-<p class="rv">Same as before: 1 month notice + 15 days' pay per year.</p>
 </div>
 <div class="it cards" data-on="7">
 <div class="card rv"><p>Government nod to retrench</p><div class="nv"><s>100</s><b>300</b></div><small>workers &middot; ID Act &rarr; IR Code Ch. X</small></div>
@@ -291,20 +291,14 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Got
 </div>
 <div class="it score" id="og" data-on="9"></div>
 
-<!-- 10 · Permanent vs contract -->
-<style>
-.panel{top:8cqh;height:60cqh;padding:2.6cqh 1.6cqw;background:#fff;border:max(3px,.3cqw) solid var(--ink)}
-.panel h3{margin:0 0 1.4cqh;font-size:2.8cqw;font-weight:900}
-.panel ul{list-style:none;margin:0;padding:0}
-.panel li{display:flex;justify-content:space-between;align-items:baseline;gap:1cqw;padding:1.8cqh 0;border-bottom:2px solid var(--ink);font-size:max(12px,1.9cqw);font-weight:700}
-.panel li:last-child{border:0}
-</style>
+<!-- 10 · The TRA: one permanent staff member, the comparison point -->
+<style>.facts small{font-weight:500;color:var(--mute);font-size:max(10px,1.2cqw);margin-left:.6cqw}</style>
 <div class="it txt" data-on="10">
-<p class="eb rv">Comparison</p>
+<p class="eb rv">Permanent staff</p>
 <h2 class="rv">Same campus. Different contract.</h2>
+<dl class="facts rv"><dt>Contract</dt><dd><span class="bl">__</span></dd><dt>Letter</dt><dd><span class="bl">__</span><small>crews: ID card only</small></dd><dt>Notice known</dt><dd><span class="bl">__</span><small>crews: none</small></dd><dt>Health check</dt><dd><span class="bl">__</span><small>crews: own pocket</small></dd></dl>
+<p class="say rv">&ldquo;<span class="bl">in their words</span>&rdquo;</p>
 </div>
-<div class="it panel" data-on="10" style="left:46cqw;width:24.5cqw;--d:.25s"><h3>Contract</h3><ul><li>Letter<span>ID only</span></li><li>Knows rights<span>Partly</span></li><li>Safe on change<span>Job kept</span></li></ul></div>
-<div class="it panel" data-on="10" style="left:72cqw;width:22.5cqw;--d:.4s"><h3>Permanent (TRA)</h3><ul><li>Letter<span class="bl">__</span></li><li>Knows rights<span class="bl">__</span></li><li>Safe if job ends<span class="bl">__</span></li></ul></div>
 
 <!-- 11 · Fixes -->
 <style>
@@ -379,15 +373,15 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Got
 {
 /* ===== Fill in after the interviews: g = met/green, l = met by loophole, a = partly/amber, r = not met/red, "" = pending. Columns: cook, housekeeping, security ===== */
 const VERDICT = [
-  ["Appointment letter", "", "a", "a"],
-  ["1 month notice", "", "a", "r"],
+  ["Appointment letter", "a", "a", "a"],
+  ["1 month notice", "r", "a", "r"],
   ["15 days' pay per year", "", "", "r"],
   ["Re-skilling pay", "", "r", "r"],
   ["Service carried over", "", "a", ""],
-  ["Dues settled", "", "l", "l"]
+  ["Dues settled", "g", "l", "l"]
 ];
 const OSH = [
-  ["Appointment letters", "", "a", "a"],
+  ["Appointment letters", "a", "a", "a"],
   ["Health check-up", "", "r", ""],
   ["Safety gear", "", "g", ""],
   ["Drinking water", "", "g", "g"],
@@ -396,7 +390,7 @@ const OSH = [
   ["Contractor licence", "", "", ""]
 ];
 
-const STEPS = ["Start","Method","Mess kitchen","Housekeeping","Security","Contract ends","New contractor","Old vs new","Verdict","OSH audit","Permanent vs contract","Fixes","Decision","Thank you"];
+const STEPS = ["Start","Method","Mess kitchen","Housekeeping","Security","Contract ends","New contractor","Old vs new","Verdict","OSH audit","The TRA","Fixes","Decision","Thank you"];
 
 /* cast positions per step: [x (cqw), feet y (cqh), scale, opacity] → cook, housekeeper, guard, one permanent staff member (TRA) */
 const hid = (x,y,s) => [x,y,s,0];
@@ -411,13 +405,13 @@ const FIG = [
   [[83,99,.45,1],[87.5,99,.45,1],[92,99,.45,1],hid(87,99,.3)],
   [[72.75,22,.55,1],[81.25,22,.55,1],[89.75,22,.55,1],hid(81,22,.3)],
   [[72.75,22,.55,1],[81.25,22,.55,1],[89.75,22,.55,1],hid(81,22,.3)],
-  [[51,94,.85,1],[58.2,94,.85,1],[65.4,94,.85,1],[83.3,94,.85,1]],
+  [[80,96,.62,.45],[86,96,.62,.45],[92,96,.62,.45],[66,96,1,1]],
   [[83,99,.45,1],[87.5,99,.45,1],[92,99,.45,1],hid(87,99,.3)],
   [[56,88,1.35,1],[68,88,1.35,1],[80,88,1.35,1],hid(68,88,.8)],
   [[52,86,1.05,1],[61,86,1.05,1],[70,86,1.05,1],[83,86,1.05,1]]
 ];
 /* the inked ground line: [from x, to x, y] */
-const GROUND = [[51,95,87],[46,96,82],[46,94,96],[46,94,96],[46,94,96],[45,92,83],[45,96,83],[80,95,99],[46.5,94,22.6],[46.5,94,22.6],[46,95,94],[80,95,99],[48,90,88],[44,97,86]];
+const GROUND = [[51,95,87],[46,96,82],[46,94,96],[46,94,96],[46,94,96],[45,92,83],[45,96,83],[80,95,99],[46.5,94,22.6],[46.5,94,22.6],[46,94,96],[80,95,99],[48,90,88],[44,97,86]];
 /* background screentone shape per step: 0 dot, 1 plus, 2 cross, 3 ring, 4 dash, 5 diamond, 6 slash */
 const TONE = [0,1,2,3,4,5,6,0,1,2,3,4,5,6];
 
@@ -432,7 +426,7 @@ const burst = (n, r0, color) => {
   }
   return '<svg class="burst" viewBox="-100 -100 200 200" aria-hidden="true"><g fill="' + color + '">' + s + '</g></svg>';
 };
-for (const f of document.querySelectorAll('#f0,#f1,#f2')) f.insertAdjacentHTML('afterbegin', burst(70, 46, '#141414'));
+for (const f of document.querySelectorAll('#f0,#f1,#f2,#f3')) f.insertAdjacentHTML('afterbegin', burst(70, 46, '#141414'));
 for (const b of document.querySelectorAll('.bigburst')) b.innerHTML = burst(110, 40, '#CFCFCF').replace('class="burst"', '');
 /* spiky shout bubble */
 {
